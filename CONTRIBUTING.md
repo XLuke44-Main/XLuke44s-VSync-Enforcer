@@ -2,8 +2,8 @@
 
 Thank you for your interest in contributing to this project.
 
-This project is independently maintained and does not accept code contributions or pull requests.
+However, I **do not** accept code contributions or pull requests, as I manage the development and maintenance of this project myself.
 
-However, **bug reports and issue submissions are always welcome.** If you encounter a bug or something isn't working as expected, please feel free to open an issue.
+**Bug reports and issue submissions are always welcome.** If you encounter a problem or notice something that isn't working as expected, please open an issue.
 
-Thank you for your understanding and for taking the time to support the project.
+Thank you for your understanding.
